@@ -1,11 +1,15 @@
 # Assembly-Transition-Matrix
-## 코드 설명
+## 코드 실행법
 INPUT에서
 
 N : 조립할 모든 조각의 수를 알파벳 대문자로 입력한다.
 
-matrix_elements : 0과 1을 이용해 처음 조각들의 상태를 입력한다. 0은 물리적으로 떨어져있음을 의미하고, 1은 물리적으로 붙어있음을 의미한다. 입력 시 각각 띄어쓰기로 구분한다.
+matrix_elements : 0과 1을 이용해 처음 조각들의 상태를 입력한다. 0은 물리적으로 떨어져 있음을 의미하고, 1은 물리적으로 붙어있음을 의미한다. 입력 시 각각 띄어쓰기로 구분한다.
 
 만약 아래의 예시와 같은 상황에서는 N = 4, matrix_elements = 0 1 1 0 1 0 1 0 1 1 0 1 0 0 1 0 을 입력해야 한다.
 
-https://github.com/kimyuna59/Assembly-Transition-Matrix/issues/1#issue-1698512376
+![Untitled](https://user-images.githubusercontent.com/129838827/236609380-bd8b6359-6c4f-48ef-a06b-2cd2b7de6074.png)
+## 코드 특징
+N = 5 (5조각) 까지 입력할 수 있다.
+
+6개 이상의 입력을 받으려면 추가로 새로운 데이터프레임을 생성하는 코드와 새로운 데이터프레임 함수를 사용하는 코드와 새로운 리스트를 생성하는 코드를 작성해야한다.
