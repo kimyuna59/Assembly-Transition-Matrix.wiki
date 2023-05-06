@@ -8,3 +8,4 @@ matrix_elements : 0과 1을 이용해 처음 조각들의 상태를 입력한다
 
 만약 아래의 예시와 같은 상황에서는 N = 4, matrix_elements = 0 1 1 0 1 0 1 0 1 1 0 1 0 0 1 0 을 입력해야 한다.
 
+https://github.com/kimyuna59/Assembly-Transition-Matrix/issues/1#issue-1698512376
